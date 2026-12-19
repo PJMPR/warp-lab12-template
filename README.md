@@ -1,4 +1,4 @@
-# Lab 11 — punkt startowy
+# Lab 12 — punkt startowy
 
 Punktem startowym jest ukończona gra z laboratorium 10:
 
